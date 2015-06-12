@@ -58,7 +58,7 @@ end
 
 final_status += check_status("go vet", "go vet ./...")
 final_status += check_status("defercheck", "defercheck ./...")
-final_status += check_output("golint", "golint ./... | grep -v comment")
+final_status += check_output("golint", "golint ./...")
 final_status += check_output("go-nyet", "go-nyet ./... | grep -v Godeps")
 final_status += check_output("varcheck", "varcheck ./... | egrep -v ':( type| status)'")
 final_status += check_output("gocyclo", "gocyclo -over 15 . | egrep -v '( Godeps|_test\.go| tests)'")
